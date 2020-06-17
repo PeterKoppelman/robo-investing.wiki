@@ -6,12 +6,11 @@ We have 10 springs within which to work.
 
 ## Sprint 1
 
+## Sprint 2
+
 LOE: 6 hours.
 
 [[RB 100] Create UI for Application](https://github.com/PeterKoppelman/robo-investing/wiki/%5BRB-010%5D-Create-UI-for-Application)
-
-
-## Sprint 2
 
 ## Sprint 3
 
