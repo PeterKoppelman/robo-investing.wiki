@@ -6,9 +6,9 @@ We have 10 springs within which to work.
 
 ## Sprint 1
 
-# LOE: 5 hours.
+# LOE: 6 hours.
+[[RB 010] Create UI for Application](https://github.com/PeterKoppelman/robo-investing/wiki/%5BRB-010%5D-Create-UI-for-Application)
 
-As, web developer, I want to create an initial cut of the MVC web app in Dash so that I have a basic framework for the UI/UX that can then be integrated with an API pull from Investors FastTrack. 
 
 ## Sprint 2
 
