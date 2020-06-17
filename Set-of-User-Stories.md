@@ -9,4 +9,4 @@ An MVP solution that will allow me to create a portfolio
 
 * [[RB 100]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40218511) Create UI for Application
 
-* [[RB 200]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39808092)Identify Metrics to Assign Portfolio Weightings
+* [[RB 200]] (https://github.com/PeterKoppelman/robo-investing/projects/2#card-39808092)Identify Metrics to Assign Portfolio Weightings
