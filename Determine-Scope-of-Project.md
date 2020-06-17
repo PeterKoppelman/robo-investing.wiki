@@ -1,2 +1,2 @@
-[RB-100][Determine Scope of Project]
+[RB-100][[Determine Scope of Project]]
 
