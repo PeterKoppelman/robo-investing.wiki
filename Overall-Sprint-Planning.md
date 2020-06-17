@@ -18,7 +18,7 @@ We have 10 springs within which to work.
 
 ### LOE: 6 hours.
 
-[[RB-200] Create UI for Application](https://github.com/PeterKoppelman/robo-investing/wiki/%5BRB-010%5D-Create-UI-for-Application)
+[[RB-200] Create Initial Cut of MVC](https://github.com/PeterKoppelman/robo-investing/wiki/%5BRB-010%5D-Create-UI-for-Application)
 
 ## Sprint 3
 
