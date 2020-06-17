@@ -1,7 +1,7 @@
 ## LOE: 2 hours
 [[RB-100] Determine Scope of Project](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219548)
 
-The project will create a portfolio of 5 - 6 mutual funds and ETFs for someone that is investing in the financial markets for the first time. The client is not that sophisticated. The balance of securities in the portfolio will be determine by age and risk tolerance.
+The project will create a portfolio of 5 - 6 mutual funds and ETFs for someone that is investing in the financial markets for the first time. The client is not that sophisticated. The balance of securities in the portfolio will be determine by age and risk tolerance. The 'risk neutral' portfolio will become more conservative as the client gets older.
 
 Still to be determined: how often will we re-balance our portfolio of securities that we suggest to clients.
 
