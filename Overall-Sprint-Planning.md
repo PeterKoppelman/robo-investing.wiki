@@ -7,7 +7,9 @@ We have 10 springs within which to work.
 ## Sprint 1
 
 [[RB 000] Determine Scope of Project](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219548)
+
 [[RB 001] Who is Our Client?](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219654)
+
 [[RB 002] Find Source Data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219903)
 ## Sprint 2
 
