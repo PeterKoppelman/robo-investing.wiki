@@ -1,7 +1,8 @@
 # LOE: 6 hrs
 
-As a web developer, I want to create a layout for the UI for the Robo Investing app so that I have a blueprint for the UI of the app.
+As a web developer, I want to create an initial cut of the MVC web app in Dash so that I have a basic framework for the UI/UX that can then be integrated with an API pull from Investors FastTrack. 
+
 
 # AC:
 
-I have HTML code that mirrors the aesthetics of the eventual UI.
+Running the app locally, I experience a basic web app in my browser.
