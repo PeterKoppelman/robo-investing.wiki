@@ -6,6 +6,8 @@ We have 10 springs within which to work.
 
 ## Sprint 1
 
+[[RB 001] Who is Our Client?](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219654)
+
 ## Sprint 2
 
 ### LOE: 6 hours.
