@@ -1,1 +1,1 @@
-[[RB-400]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627236)
+[[RB-400] [Determine Required Items From Data Provider] (https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627236)
