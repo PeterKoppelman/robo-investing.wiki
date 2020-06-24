@@ -36,4 +36,4 @@ We have 10 springs within which to work.
 [[RB-900] Feedback from clients of Initial System](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40471197)
 
 ## Sprint 10
-[[RB-1000] Demo of Final system] (https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
+[[RB-1000] Demo of Final system](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
