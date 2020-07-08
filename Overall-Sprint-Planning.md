@@ -25,10 +25,27 @@ We have 10 springs within which to work.
 ## Sprint 4
 
 ## Sprint 5
+Team will have conference call with representative of Investors Fastrack. The purpose of the call is to determine the data that Investors Fastrack has and how their API works. After speaking with them, it was determined that we need to write a cron job that runs at 6:45 PM Monday - Friday to get closing data.
+
+LOE: 1 hour
 
 ## Sprint 6
+Determine architecture to use for front end - will it be Dash or Dash Bootstrap Components? There seems to be an issue with Dash Bootstrap, but this maybe due to the software engineer's lack of knowledge as to how to use the product. Follow up with the instructor may be needed to make a final determination on the architecture to use.
+
+Write code for front ends in Dash and Dash Bootstrap for use in initial review of code with clients (initial review will take place as part of Sprint 7).
+
+Write code for download of closing data from Investors Fastrack.
+
+Client information and market data will be held in an RDBMS, most likely sqlite or mysql. If time permits, the project team will look at using a cloud product to hold the data.
+
+Start to write code and 
+
+LOE: 20 hours
 
 ## Sprint 7
+Review progress to date and get initial feedback from clients. Determine feasibility of extra work that has been requested for release 1.0. Continue coding on project.
+
+LOE: 20 hours
 
 ## Sprint 8
 
@@ -37,3 +54,5 @@ We have 10 springs within which to work.
 
 ## Sprint 10
 [[RB-1000] Demo of Final system](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
+
+LOE: 7 minutes.
