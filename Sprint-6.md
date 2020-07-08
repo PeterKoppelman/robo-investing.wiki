@@ -10,6 +10,6 @@ Initially Peter will handle the front end and Michael will work on the download 
 
 [[RB-600] Determine Architecture to use for Front End](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784)
 
-[[RB-610] Start writing code to get market data] (https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
+[[RB-610] Start writing code to get market data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
 
 LOE: 20 hours
