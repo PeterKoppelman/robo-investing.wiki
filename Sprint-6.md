@@ -8,7 +8,7 @@ Client information and market data will be held in an RDBMS, most likely sqlite 
 
 Initially Peter will handle the front end and Michael will work on the download of data from Investors Fastrack.
 
-[https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784]
+[[RB-600][https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784]]
 
 
 LOE: 20 hours
