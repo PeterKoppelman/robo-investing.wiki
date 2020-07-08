@@ -12,4 +12,6 @@ Initially Peter will handle the front end and Michael will work on the download 
 
 [[RB-610] Start writing code to get market data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
 
+[[RB-620] Wrtie cron job to automate download of market data every business day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
+
 LOE: 20 hours
