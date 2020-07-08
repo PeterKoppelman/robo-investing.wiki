@@ -38,7 +38,7 @@ Write code for download of closing data from Investors Fastrack.
 
 Client information and market data will be held in an RDBMS, most likely sqlite or mysql. If time permits, the project team will look at using a cloud product to hold the data.
 
-Start to write code. Initially Peter will handle the front end and Michael will work on the download of data from Investors Fastrack.
+Initially Peter will handle the front end and Michael will work on the download of data from Investors Fastrack.
 
 LOE: 20 hours
 
