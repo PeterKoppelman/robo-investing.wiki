@@ -9,7 +9,7 @@ Create a Sample Portfolio:
 
 
 Contact Us:
-https://github.com/PeterKoppelman/robo-investing/blob/July-13-update/contact-us-screen.jpeg
+![](https://github.com/PeterKoppelman/robo-investing/blob/July-13-update/contact-us-screen.jpeg)
 
 
 
