@@ -24,4 +24,4 @@ I want to make sure that I can complete the work in the time given
 As a web designer 
 I want to make sure that I can complete the work in the time given.
 
-LOE: 20 hours
+LOE: 25 hours
