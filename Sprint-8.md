@@ -1,1 +1,1 @@
-[https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280)
+[RB-800][Learn more about software][https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280)
