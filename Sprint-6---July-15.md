@@ -17,7 +17,7 @@ Initially Peter will handle the front end and Michael will work on the download 
 
 
 Screens for the system:
-he following screens for the project have been completed:
+The following screens for the project have been completed:
 
 Welcome Screen:
 ![](https://github.com/PeterKoppelman/robo-investing/blob/July-13-update/Welcome-screen.jpeg)
