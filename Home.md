@@ -9,6 +9,7 @@ The weighting of the portfolio will be made on a combination of age and risk tol
 The directory structure of the system is as follows:
 
 prod
+
   |->apps
 
   |->database
