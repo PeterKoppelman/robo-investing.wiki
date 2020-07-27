@@ -18,7 +18,7 @@ prod
 
 The main directory contains a single program called apps.py. The apps program runs the system. It contains the main screen and calls the callback and layout programs.
 
-The apps directory contains the following programs"
+The apps directory contains the following programs:
 
 1) callbacks.py - contains all of the callbacks for the system. It has four sections:
 
