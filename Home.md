@@ -7,8 +7,8 @@ The MVP for the project will be a portfolio made up of a maximum of 5 -6 mutual 
 The weighting of the portfolio will be made on a combination of age and risk tolerance. As a person gets older the 'risk neutral' point for determining the weighting of the portfolio will become more conservative.
 
 The directory structure of the system is as follows:
-prod
 
+prod
   |->apps
 
   |->database
