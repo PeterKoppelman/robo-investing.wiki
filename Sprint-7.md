@@ -1,6 +1,6 @@
 ### LOE: 25 hours
 
-[[RB-700] Continue to work on system](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927003)
+[[RB-710] [Create Database Storage Mechanism](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
 
 Review progress to date and get initial feedback from clients for backlog refinements. 
 1) Determine feasibility of extra work that has been requested for release 1.0.
