@@ -83,6 +83,11 @@ I want to make sure that I can complete the work in the time given
 As a web designer 
 I want to make sure that I can complete the work in the time given.
 
+# LOE 15 hours
+
+[[RB-700] [Continue to work on system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927003)
+
+
 ## Sprint 8
 
 ### LOE: 15 hours
