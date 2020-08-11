@@ -44,7 +44,6 @@ Initially Peter will handle the front end and Michael will work on the download 
 ## Sprint 8
 
 ### [[RB-800] [Learn More About Software]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280)
-Learn more about HTML and CSS so that the look and feel of the screens in the project look more professional.
 
 ### [[RB-810] [Have First Cut of Remaining Screens in the System Ready for Client Review]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41948264)
 
