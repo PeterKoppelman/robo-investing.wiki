@@ -72,18 +72,7 @@ Review progress to date and get initial feedback from clients for backlog refine
 
 Get 'buy in' from product manager and clients for all changes that have to be made, the timing of the changes and whether they will be in release 1.0.
 
-Continue coding on project.
-
-As a project manager 
-I want to make sure that the workload that we have agreed upon with the client is feasible for MVP in the time frame that we have agreed to.
-
-As a software engineer
-I want to make sure that I can complete the work in the time given
-
-As a web designer 
-I want to make sure that I can complete the work in the time given.
-
-# LOE 15 hours
+### LOE 15 hours
 
 [[RB-700] [Continue to work on system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927003)
 
