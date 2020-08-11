@@ -8,6 +8,7 @@ Client information and market data will be held in an RDBMS, most likely sqlite 
 
 Initially Peter will handle the front end and Michael will work on the download of data from Investors Fastrack.
 
+LOE: 2 hours
 [[RB-600] Determine Architecture to use for Front End](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784)
 Architecture for the front end will be Dash from Plotly and Dash bootstrap components from Faculty AI. The database will be sqlite (RDBMS). For the MVP there will not be a lot of data. If time permits, we will investigate using cloud software.
 
