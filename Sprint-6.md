@@ -1,19 +1,27 @@
-Initially Peter will handle the front end and Michael will work on the download of data from Investors Fastrack.
-
-### LOE: 5 hours
-
-[[RB-600] Determine Architecture to use for Front End](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784)
-Architecture for the front end will be Dash from Plotly and Dash bootstrap components from Faculty AI. The database will be sqlite (RDBMS). For the MVP there will not be a lot of data. If time permits, we will investigate using cloud software.
-
-### LOE: 2 hours
-
-[[RB-610] Start writing code to get market data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
-As of July 15, we have successfully used the vendor API to get daily data. Exactly how we will use this in a production environment has yet to be determined. Should we pull down the data that we need every time we run the system or run a cron job every night to just pull down the information that we need in our database and have the system get data from the database when we need it.
-
-### LOE: 3 hours
-[[RB-620] Write cron job to automate download of market data every business day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
+Initially Peter will handle the front end, and Michael will work on the download of data from Investors Fastrack.
 
 
+### [[RB-600] Determine Architecture to use for Front End](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784)
+
+As a software engineer I want to determine the correct type of software to use for the project
+
+LOE: 5 hours
+
+AC: After speaking with relevant authorities and troubleshooting solutions, I arrive at a solution in which I am certain that I will be able to achieve my objectives.
+
+
+### [[RB-610] Start writing code to get market data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
+
+As a software engineer I want to use the vendor's API to download market data.
+
+LOE: 2 hours
+
+AC: I am able to receive the relevant data in json format via API.
+
+[[RB-620] Write CRON Job to Automate Download of Market Data Every Business Day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
+
+
+NOTES:
 
 Screens for the system:
 The following screens for the project have been completed:
