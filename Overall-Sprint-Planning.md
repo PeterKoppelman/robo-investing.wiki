@@ -14,11 +14,11 @@ We have 10 springs within which to work.
 
 ### LOE: 2 hours
 [[RB-120] Find Source Data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219903)
+
 ## Sprint 2
 
-### LOE: 6 hours.
-
-[[RB-200] Create Initial Cut of MVC](https://github.com/PeterKoppelman/robo-investing/wiki/%5BRB-010%5D-Create-UI-for-Application)
+### LOE: 5 hours
+[[RB-200][Create initial cut of MVC Web Application]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40218511)
 
 ## Sprint 3
 
