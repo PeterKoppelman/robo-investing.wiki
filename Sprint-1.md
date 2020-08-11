@@ -21,7 +21,7 @@ LOE: 2 hours
 
 AC: I can succinctly describe our target client based on their financial sophistication and wealth.
 
-[[RB-120] Find Source Data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219903)
+### [[RB-120] Find Source Data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219903)
 As a software engineer
 I need to find a source for the data that we will need to create the portfolio and get daily close prices
 so that I can create an MVP.
