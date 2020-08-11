@@ -10,7 +10,7 @@ LOE: 5 hours
 AC: After speaking with relevant authorities and troubleshooting solutions, I arrive at a solution in which I am certain that I will be able to achieve my objectives.
 
 
-### [[RB-610] Start writing code to get market data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
+### [[RB-610] Start Writing Code to Get Market Data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
 
 As a software engineer I want to use the vendor's API to download market data.
 
