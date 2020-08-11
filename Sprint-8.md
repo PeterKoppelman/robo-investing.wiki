@@ -1,4 +1,4 @@
-### [RB-800] [Learn More About Software]
+### [RB-800] [Learn More About Software](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280)
 As a software engineer I want to learn more about the front end software that we are using because I want the system to be perfect.
 1) Have the welcome screen appear when the system is started
 2) Learn more about CSS so that the screens look better
