@@ -26,8 +26,6 @@ We have 10 sprints within which to work.
 
 ## Sprint 6
 
-Initially Peter will handle the front end and Michael will work on the download of data from Investors Fastrack.
-
 ### [[RB-600] [Determine Architecture to use for Front End]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526784)
 
 ### [[RB-610] [Start Writing Code to Get Market Data]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
