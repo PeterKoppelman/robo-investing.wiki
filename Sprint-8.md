@@ -9,7 +9,7 @@ LOE: 15 hours
 
 AC: I am satisfied with the appearance of the screens
 
-### [[RB-810] Have first cut of remaining screens in the system ready for client review](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41948264)
+### [[RB-810] [Have first cut of remaining screens in the system ready for client review]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41948264)
 
 As a project manager I want to have the rest of the screens in the system complete for an initial client review. Feedback will help determine the work in the remaining two sprints.
 
