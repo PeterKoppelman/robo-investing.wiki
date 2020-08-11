@@ -2,7 +2,7 @@ This course has 12 sessions. The first and last session are not sprint-based.
 
 We have 10 sprints within which to work.
 
-## 
+## [Sprint 1](https://github.com/PeterKoppelman/robo-investing/wiki/Sprint-1)
 
 ### [[RB-100] [Determine Scope of Project]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40219548)
 
