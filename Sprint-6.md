@@ -18,7 +18,7 @@ LOE: 2 hours
 
 AC: I am able to receive the relevant data in json format via API.
 
-[[RB-620] Write CRON Job to Automate Download of Market Data Every Business Day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
+### [[RB-620] Write CRON Job to Automate Download of Market Data Every Business Day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
 
 
 NOTES:
