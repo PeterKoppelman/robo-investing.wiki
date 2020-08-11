@@ -20,8 +20,15 @@ AC: I am able to receive the relevant data in json format via API.
 
 ### [[RB-620] Write CRON Job to Automate Download of Market Data Every Business Day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
 
+Market Data Every Business Day]
+As a software engineer I want to create a cron job that will automate the download of market data every day.
 
-NOTES:
+LOE: 3 hours
+
+AC: I am able to successfully run my program at a specified time
+
+
+### NOTES:
 
 Screens for the system:
 The following screens for the project have been completed:
