@@ -18,7 +18,8 @@ Architecture for the front end will be Dash from Plotly and Dash bootstrap compo
 [[RB-610] Start writing code to get market data](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526914)
 As of July 15, we have successfully used the vendor API to get daily data. Exactly how we will use this in a production environment has yet to be determined. Should we pull down the data that we need every time we run the system or run a cron job every night to just pull down the information that we need in our database and have the system get data from the database when we need it.
 
-[[RB-620] Wrtie cron job to automate download of market data every business day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
+### LOE 3 hours
+[[RB-620] Write cron job to automate download of market data every business day](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41526997)
 
 
 
