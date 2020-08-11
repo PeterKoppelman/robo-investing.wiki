@@ -74,7 +74,7 @@ Get 'buy in' from product manager and clients for all changes that have to be ma
 
 ### LOE 15 hours
 
-[[RB-700] [Continue to work on system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927003)
+[[RB-710] [Create Database Storage Mechanism]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
 
 
 ## Sprint 8
