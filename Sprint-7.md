@@ -1,6 +1,16 @@
-### LOE: 25 hours
+### [[RB-700] [Continue to Work on System]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927003)
 
-[[RB-700] [Continue to Work on System]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927003)
+Now that tasks to determine front end software and API request from vendor have been completed as a software engineer I want to create the following screens to complete the system:
+1) Login screen for clients
+2) Screen to show current and historical value of clients portfolio
+3) FAQ screen
+4) Screen for someone to create an account (become a client) and wire us money.
+
+LOE: 25 hours
+
+AC: The "Login," "Current/Historical", "FAQ," and "Wire" screens are functional.
+
+### NOTES:
 
 Review progress to date and get initial feedback from clients for backlog refinements. 
 1) Determine feasibility of extra work that has been requested for release 1.0.
