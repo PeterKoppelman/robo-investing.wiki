@@ -28,3 +28,18 @@ Review progress to date and get initial feedback from clients for backlog refine
 Get 'buy in' from product manager and clients for all changes that have to be made, the timing of the changes and whether they will be in release 1.0.
 
 ### [[RB-710] [Create Database Storage Mechanism]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
+
+As a software engineer I want to create SQL queries to write securities data to a static database on an ongoing basis.
+
+There will be multiple tables in the system:
+1) Hold information on all comments.
+2) Hold historical market close data on all securities in the portfolio.
+3) Hold information on clients.
+
+See [RB-620].  It is a critical path task for this task.
+
+LOE: 10 hours
+
+AC: Create the tables and incorporate them into the callback program for the screens where necessary. 
+
+AC2: Test the code to make sure that it works. Add any information where necessary
