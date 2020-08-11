@@ -18,7 +18,7 @@ We have 10 sprints within which to work.
 ## Sprint 2
 
 ### LOE: 5 hours
-[[RB-200][Create initial cut of MVC Web Application]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40218511)
+[[RB-200][Create Initial Cut of MVC Web Application]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40218511)
 
 ## Sprint 3
 
@@ -28,7 +28,7 @@ We have 10 sprints within which to work.
 ## Sprint 4
 
 ### LOE: 2 hours
-[[RB-400][Determine responsibility]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627376)
+[[RB-400][Determine Responsibility]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627376)
 
 ## Sprint 5
 ### LOE: 2 hours
