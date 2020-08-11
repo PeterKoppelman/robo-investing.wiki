@@ -51,4 +51,4 @@ We have 10 sprints within which to work.
 
 ## Sprint 10
 
-### [[RB-1000] [Demo of Final system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
+### [[RB-1000] [Demo of Final System]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
