@@ -1,5 +1,6 @@
+### LOE: 15 hours
 [[RB-800] Learn more about software](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280)
-Learn more about HTML and CSS so htat hte look and feel of the screens in the project look more professional
+Learn more about HTML and CSS so htat hte look and feel of the screens in the project look more professional.
 
 [[RB-810] Learn more about how to use Github](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927355)
 
