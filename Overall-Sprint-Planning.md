@@ -31,9 +31,8 @@ We have 10 sprints within which to work.
 [[RB-400][Determine responsibility]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627376)
 
 ## Sprint 5
-Team will have conference call with representative of Investors Fastrack. The purpose of the call is to determine the data that Investors Fastrack has and how their API works. After speaking with them, it was determined that we need to write a cron job that runs at 6:45 PM Monday - Friday to get closing data.
-
-LOE: 1 hour
+### LOE: 2 hours
+[[RB-500] [Determine Required Items from Data Provider] ](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627236)
 
 ## Sprint 6
 Determine architecture to use for front end - will it be Dash or Dash Bootstrap Components? There seems to be an issue with Dash Bootstrap, but this maybe due to the software engineer's lack of knowledge as to how to use the product. Follow up with the instructor may be needed to make a final determination on the architecture to use.
