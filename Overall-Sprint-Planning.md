@@ -101,6 +101,8 @@ Learn more about HTML and CSS so htat hte look and feel of the screens in the pr
 [[RB-810] Have first cut of remaining screens in the system ready for client review](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41948264)
 
 ## Sprint 9
+
+### LOE: 3-10 hours
 [[RB-900] Feedback from clients of Initial System](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40471197)
 
 ## Sprint 10
