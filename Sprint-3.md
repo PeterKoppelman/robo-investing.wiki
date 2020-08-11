@@ -1,4 +1,4 @@
-###[[RB-300] [Determine Logic]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39808092)
+### [[RB-300] [Determine Logic]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39808092)
 
 As a software engineer I want to determine the logic for the system so that I can complete the MVP. 
 
