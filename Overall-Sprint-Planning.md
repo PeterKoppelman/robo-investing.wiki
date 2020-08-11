@@ -22,6 +22,9 @@ We have 10 sprints within which to work.
 
 ## Sprint 3
 
+### LOE: 3 hours
+[[RB-300] [Determine Logic]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39808092)
+
 ## Sprint 4
 
 ## Sprint 5
