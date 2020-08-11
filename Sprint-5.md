@@ -1,4 +1,4 @@
-### [RB-500] [Determine Required Items from Data Provider] ](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627236)
+### [RB-500][Determine Required Items from Data Provider] ](https://github.com/PeterKoppelman/robo-investing/projects/2#card-39627236)
 
 As a software engineer I want to determine data items for input from user for MVP. 
 
