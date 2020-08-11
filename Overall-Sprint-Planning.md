@@ -82,6 +82,7 @@ Get 'buy in' from product manager and clients for all changes that have to be ma
 ### LOE: 15 hours
 
 [[RB-800] [Learn More About Software]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41927280)
+
 Learn more about HTML and CSS so that the look and feel of the screens in the project look more professional.
 
 ### LOE: 5 hours
