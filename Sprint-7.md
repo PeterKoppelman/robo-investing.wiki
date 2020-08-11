@@ -19,4 +19,4 @@ Get 'buy in' from product manager and clients for all changes that have to be ma
 
 ### LOE 15 hours
 
-[[RB-710] [Create Database Storage Mechanism](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
+[[RB-710] [Create Database Storage Mechanism]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
