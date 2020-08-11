@@ -27,6 +27,4 @@ Review progress to date and get initial feedback from clients for backlog refine
 
 Get 'buy in' from product manager and clients for all changes that have to be made, the timing of the changes and whether they will be in release 1.0.
 
-### LOE 15 hours
-
-[[RB-710] [Create Database Storage Mechanism]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
+### [[RB-710] [Create Database Storage Mechanism]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-41527933)
