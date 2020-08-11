@@ -54,4 +54,4 @@ Learn more about HTML and CSS so that the look and feel of the screens in the pr
 
 ## Sprint 10
 
-###[[RB-1000] [Demo of Final system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
+### [[RB-1000] [Demo of Final system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
