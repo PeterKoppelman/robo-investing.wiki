@@ -1,4 +1,4 @@
-### [[RB-1000] [Demo of Final system]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
+### [[RB-1000] [Demo of Final System]](https://github.com/PeterKoppelman/robo-investing/projects/2#card-40470990)
 
 As a project manager/product owner
 I want to update UI/UX based on client feedback
